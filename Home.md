@@ -1,8 +1,8 @@
-# Status Codes used in the APIs
+# Status Codes used in the API
 ### 200 - OK
 ### 413 - Requested Line is out of Bounds
 
-# Request Params used in the APIs
+# Request Params used in the API
 | Param                              | Valid values                                           | Required |
 | ---------------------------------- | -------------------------------------------------------| -------- |
 | LineIndex                          | Full Path of Input File in String                      |     Yes  |
@@ -11,7 +11,7 @@
 # API - Getting text for the Line Index
 ## GET request
 ## VERSION v1.2
-## URL - http://localhost:4567/lines/43885556
+## Sample Request URL - http://localhost:4567/lines/43885556
 ### Sample response body - 
 ```json
 {
