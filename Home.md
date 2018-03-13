@@ -11,7 +11,7 @@
 # API - Getting text for the Line Index
 ## GET request
 ## VERSION v1.2
-## URL - localhost:4567/lines/<LineIndex>
+## URL - http://localhost:4567/lines/43885556
 ### Sample response body - 
 ```json
 {
